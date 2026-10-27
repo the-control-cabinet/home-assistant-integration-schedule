@@ -1,0 +1,30 @@
+type,item,status
+Automation,RSS/news notification automation (finish),WIP
+Automation,Evohome zone ≤5.5 °C / stuck-override alert,Planned
+Automation,VPin table-aware lighting (MQTT from PinUp Popper + Hue colour extraction),Planned
+Automation,Shower sub-metering extended to the other en-suites,Planned
+Automation,Dishwasher sub-metering (smart plugs × 2),Planned
+Automation,"Aico fire-mode responses (lights on, fans off)",Planned
+Integration,Aircon timer data point (LocalTuya),WIP
+Integration,Electric vehicle integration: complete pairing,WIP
+Integration,Fireplace blower (BLE),WIP
+Integration,CO2/VOC sensor reporting throttle,WIP
+Integration,ELK-BLEDOM06 LED controller (HACS),Planned
+Integration,Phone-location integration migration (avoid 30-day re-auth),Planned
+Integration,Water supplier smart meter (awaiting activation),WIP
+Integration,Perimeter sensing,Planned
+Platform,Uptime Kuma (integration/gateway health),Planned
+Platform,OpenWebRX SDR receiver via Portainer,Planned
+Platform,InfluxDB + Grafana long-term trending,Planned
+Platform,Node-RED supervisory flows (project #3),WIP
+Platform,"Credential rotation (MQTT, cloud accounts, ESP32 fallback, API keys)",WIP
+Presence,Bermuda 3D spatial mapping,Planned
+Cameras,Local RTSP cameras and NVR (Frigate),Planned
+Voice,"Local voice assistant (INMP441 mic, AI agent, smart-speaker playback)",Planned
+Dashboard,Whole-home energy dashboard (#5),Planned
+Dashboard,Aico fire/CO status card,Planned
+Clean-up,Energy supplier integration: review 161 config entries (duplicate cost trackers / target rates) and the numbering,WIP
+Clean-up,Remove the leftover ZHA integration (Zigbee now on Zigbee2MQTT),Planned
+Clean-up,"Confirm currency rates, AuroraWatch UK and bank-holiday sources (not in config entries)",Planned
+Documentation,Document the 2 custom dashboards and the default Overview views,Planned
+Platform,"ADS-B receiver (local aircraft tracking, dump1090) to complement the cloud flight-tracking service",Planned

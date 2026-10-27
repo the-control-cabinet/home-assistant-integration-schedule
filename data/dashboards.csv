@@ -1,0 +1,10 @@
+dashboard,content,status
+Water,"Sections view: 14 gauges (Gauge Card Pro, square-root zones), status and bill panels, 24 h draws chart (ApexCharts), 24 h pressure trend",Live
+Weather,"Forecasts, Met Office warnings tile (card-mod colouring by severity), RainViewer radar card, local weather station",Live
+Aurora,AuroraWatch UK and NOAA aurora forecast,Live
+Travel & info,"Rail departures card, flight tracking, currency rates, sports scores, bank holidays",Live
+Media & home,"Music Assistant, TVs, photo slideshow, pixel displays",Live
+Heating,"Evohome zones (cloud + RAMSES-II rf_* entities), heat demand",Live
+VPin,"Rail-current card per PSU (60 s history, fast/smoothed/peak, zero/reset buttons)",Live
+Life safety,Aico fire/CO/fault status,Planned
+Energy (#5),"Whole-home energy dashboard: energy supplier, smart meter, EV charger, EV, sub-metering",Planned

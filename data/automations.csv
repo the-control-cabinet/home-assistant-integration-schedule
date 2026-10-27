@@ -1,0 +1,13 @@
+area,automation,what_it_does,status
+Life safety,Aico - Fire / CO / Fault alert,"Fire, CO or fault active/cleared → phone + persistent notification",Live
+Life safety,Aico - interface offline,Either Shelly unavailable 5 min → alert; back online → alert,Live
+HVAC,Aircon Sleep - Force Cool Mode,"Sleep mode only works in Cool (a data-point constraint), so selecting sleep forces Cool",Live
+Weather & washing,Rain Warnings,Consolidated rain warnings from several weather sources,Live
+Weather & washing,Outdoor AI camera check,"Generative AI reviews an outdoor camera snapshot, e.g. washing on the line",Live
+Travel,Google Travel Time (2 automations),Commute travel-time notifications,Live
+Security & access,Access control → intruder alarm interlock,Links the access-control and alarm systems (details withheld),Live
+Security & access,Wireless-button entrance control,Button event operates an entrance (rebuilt after a false-trigger fix; details withheld),Live
+Water,Steady low water flow,Low steady flow for 10 min (drift or leak) → phone alert,Live
+Water,Shower Master En-Suite (3 automations),"Capture start, humidity confirmation, calculate usage per shower",Live
+Water,Washing Machine (2 automations),"Capture start reading, calculate usage per cycle",Live
+Personal,"Personal notification (1, not itemised)",Personal finance notification,Live

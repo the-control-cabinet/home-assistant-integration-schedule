@@ -1,0 +1,90 @@
+system,integration,transport_protocol,path,direction,purpose,status
+Heating & HVAC,Evohome (cloud) + evohome_1 custom copy,Honeywell TCC cloud API,Cloud,Read/Write,"Zone climate, system mode (two controllers)",Live
+Heating & HVAC,ramses_cc (RAMSES-II),868 MHz RF via ramses_esp gateway → MQTT,Local,Read/Write (audited),"Device-level zones, heat demand, BDR91s, DHW",Live
+Heating & HVAC,Weather/indoor-climate station (vendor cloud + webhook),Vendor cloud API + webhook,Cloud,Read,"Indoor/outdoor environment, rain gauge",Live
+Heating & HVAC,LocalTuya (portable aircon),Tuya local protocol (LAN),Local,Read/Write,"Aircon power, mode, setpoint, fan, swing, sleep",Live
+Heating & HVAC,"Air purifier/fan (vendor cloud, 2)",Vendor cloud API,Cloud,Read/Write,Air purifier/fan,Live
+Heating & HVAC,Air purifier/humidifier (vendor cloud),Vendor cloud API,Cloud,Read/Write,Air purifier/humidifier,Live
+Energy & water,Energy supplier API,Supplier API,Cloud,Read,"Tariffs, consumption, cost trackers (161 entries; duplicates to review)",Live
+Energy & water,Smart-meter data service (DCC),DCC smart-meter data API,Cloud,Read,Electricity and gas meter readings,Live
+Energy & water,EV charger (vendor cloud),Vendor cloud API,Cloud,Read/Write,EV charger status and control,Live
+Energy & water,Mains water monitor (ESPHome),TUF-2000M Modbus RTU/RS485 → ESP32 native API,Local,Read,"Flow, totals, per-draw tracking, pressure",Live
+Energy & water,Water supplier smart meter (HACS),Supplier portal API,Cloud,Read,Smart water meter readings,Pending activation
+Energy & water,Utility meter / templates,HA core,Local,Read,"Daily–yearly totals, costs, sub-metering",Live
+Energy & water,Carbon Intensity UK / Electricity Maps (CO2 Signal),Public APIs,Cloud,Read,Grid carbon intensity,Live
+Life safety & security,Aico fire/CO interface (Shelly Plus i4 DC + Plus 1),Shelly local API (Wi-Fi),Local,Read/Write,"Fire, CO, fault; sound all alarms",Live
+Life safety & security,Doorbell and cameras (vendor cloud),Vendor cloud,Cloud,Read,Camera events and snapshots for AI tasks,Live
+Life safety & security,Intruder alarm (vendor cloud),Vendor cloud,Cloud,Read/Write,Alarm status and control,Live
+Life safety & security,Door lock (vendor cloud),Vendor cloud,Cloud,Read/Write,Lock status and control,Live
+Life safety & security,Door lock (BLE via proxies),BLE via ESP32 proxies,Local,Read/Write,Local lock path (cloud path preferred for reliability),Partial
+Field networks & platform,Zigbee2MQTT,"Zigbee 3.0 (Sonoff ZBDongle-P, channel 11) → MQTT",Local,Read/Write,"All Zigbee sensors, buttons, plugs",Live
+Field networks & platform,MQTT (Mosquitto),MQTT broker add-on,Local,Read/Write,"Z2M, ramses_cc, rtl_433, custom scanners",Live
+Field networks & platform,ESPHome,"Native API (encrypted), 13 ESPHome devices",Local,Read/Write,"Monitoring boards, BLE proxies, camera",Live
+Field networks & platform,Bluetooth (12 adapters/proxies) + ESP32 BLE proxies,BLE (passive) via 4+ ESPHome proxies,Local,Read,BLE devices across the house,Live
+Field networks & platform,Bermuda BLE Trilateration,BLE RSSI from proxies,Local,Read,Room-level presence,Live
+Field networks & platform,iBeacon,BLE,Local,Read,Beacon tracking,Live
+Field networks & platform,rtl_433 (RTL-SDR),433/868 MHz receive → MQTT,Local,Read,Third-party RF sensors (e.g. weather sensor),Live
+Field networks & platform,Matter / Thread,Matter over Thread/Wi-Fi,Local,Read/Write,Matter devices; Thread network,Live
+Field networks & platform,Shelly (2),Local API,Local,Read/Write,Relays and inputs,Live
+Field networks & platform,Tuya-platform devices (vendor cloud),Vendor cloud,Cloud,Read/Write,Tuya devices not on LocalTuya,Live
+Field networks & platform,Sonoff Wi-Fi devices (vendor cloud / LAN),Vendor cloud / LAN,Hybrid,Read/Write,Sonoff Wi-Fi devices,Live
+Field networks & platform,Appliance hub (vendor cloud),Vendor cloud,Cloud,Read/Write,Appliance-hub devices,Live
+Field networks & platform,Router integration,Router API (LAN),Local,Read,"Device presence, router stats",Live
+Field networks & platform,UPnP / Speedtest,LAN / internet test,Hybrid,Read,"Throughput, WAN status",Live
+Field networks & platform,RESTful / Command Line,HTTP / shell,Hybrid,Read,Custom sensors (e.g. weather station),Live
+Field networks & platform,HACS,Community store,Cloud,n/a,Custom integrations and cards,Live
+Field networks & platform,Supervisor / add-ons,HAOS,Local,n/a,"Mosquitto, Z2M, ESPHome Builder, AppDaemon, Portainer, Node-RED, Selenium",Live
+Field networks & platform,ZHA (legacy entry),Zigbee (superseded by Zigbee2MQTT),Local,n/a,Left over after the Z2M migration,Remove
+Field networks & platform,go2rtc,Camera stream relay,Local,Read,Camera streaming for dashboards,Live
+Field networks & platform,Private BLE devices (4),BLE (resolvable private addresses) via proxies,Local,Read,Phone/watch presence,Live
+Field networks & platform,HASS.Agent (4 PCs),Local API / MQTT,Local,Read/Write,PC sensors and commands,Live
+Field networks & platform,HomeKit Controller (2),HomeKit over IP,Local,Read/Write,HomeKit-native devices,Live
+Field networks & platform,Smart-speaker platform (vendor cloud),Vendor cloud,Cloud,Read,"Google Home devices, alarms and timers",Live
+Lighting & devices,Philips Hue,"Hue bridge, local API",Local,Read/Write,Lighting,Live
+Lighting & devices,Nanoleaf,Local API,Local,Read/Write,Light panels,Live
+Lighting & devices,Hunter Douglas PowerView,"Hub, local API",Local,Read/Write,Motorised blinds,Live
+Lighting & devices,Robot mower (vendor cloud),Vendor cloud,Cloud,Read/Write,Robot mower,Live
+Lighting & devices,Pixel displays (local),Local API,Local,Write,Pixel displays and notifications,Live
+Lighting & devices,Keg monitor (BLE),BLE,Local,Read,Keg monitor,Live
+Lighting & devices,Kitchen appliances (BLE),BLE via proxies,Local,Read,Cooking probe; coffee machine,Live
+Lighting & devices,Thermostat/camera platform (vendor cloud),Vendor cloud,Cloud,Read,Thermostat/camera devices (current and legacy APIs),Live
+Lighting & devices,Switches and sockets (vendor hub / cloud),Vendor hub / cloud,Hybrid,Read/Write,Smart switches and sockets,Live
+Lighting & devices,Cololight,Local API,Local,Read/Write,Cololight lamp,Live
+Lighting & devices,Appliances (vendor cloud),Vendor cloud,Cloud,Read/Write,LG appliances,Live
+Lighting & devices,3D printers,Local MQTT / LAN,Local,Read,3D printer status,Live
+Lighting & devices,Cooking and brewing appliances,BLE / vendor API,Hybrid,Read,Grill; brewing system,Live
+Lighting & devices,Custom integration (to describe),Custom,Hybrid,Read,To describe,Confirm
+Media,Music server (local),"Local server, streaming-service provider",Hybrid,Read/Write,Whole-home music,Live
+Media,Sonos / Google Cast / DLNA renderers (4),LAN,Local,Read/Write,Speakers and casting,Live
+Media,Voice assistant devices (vendor cloud),Vendor cloud,Cloud,Read/Write,"Echo devices, announcements",Live
+Media,Samsung (3) / LG webOS (2) / Vidaa (2) / Android TV & Fire TV ADB (8) / Android TV Remote,LAN,Local,Read/Write,TV control,Live
+Media,Set-top boxes (7),LAN,Local,Read/Write,TV set-top boxes,Live
+Media,Games consoles (vendor cloud),Vendor cloud,Cloud,Read,Console status,Live
+Media,Internet radio; photo-album slideshow,Public API / cloud album,Cloud,Read,Radio; photo slideshow,Live
+Media,PJLink,TCP (PJLink),Local,Read/Write,Projector control (VPin 4th screen),Live
+Weather & environment,Met Office (incl. warnings),Public API / XML feed,Cloud,Read,Forecast and weather warnings,Live
+Weather & environment,Met.no (2) / Google Weather,Public APIs,Cloud,Read,Forecast cross-check,Live
+Weather & environment,Weather Underground (local station),REST,Cloud,Read,Hyper-local observations,Live
+Weather & environment,RainViewer radar (card),Public tiles,Cloud,Read,Rain radar on dashboard,Live
+Weather & environment,Google Air Quality / Kleenex Pollen Radar,Public APIs,Cloud,Read,"Air quality, pollen",Live
+Weather & environment,Environment Agency Flood Gauges (4 gauges),Public API,Cloud,Read,River levels,Live
+Weather & environment,NOAA Aurora / AuroraWatch UK,Public APIs,Cloud,Read,Aurora forecast,Live (AuroraWatch to confirm)
+Weather & environment,Sun / Moon / ISS,HA core / public API,Hybrid,Read,Astronomical triggers,Live
+AI & cloud services,Generative AI service (AI Task),Cloud API,Cloud,Read,Image analysis (washing-line detection),Live
+AI & cloud services,Travel-time and text-to-speech services,Cloud APIs,Cloud,Read,Travel times; speech,Live
+AI & cloud services,Off-site cloud backup,Cloud storage,Cloud,Write,Off-site backups,Live
+AI & cloud services,Webhook automation service,Cloud webhooks,Cloud,Read/Write,Legacy bridges,Live
+AI & cloud services,Home Assistant Cloud (remote access),"Encrypted cloud relay, no inbound ports",Cloud,n/a,Remote access,Live
+Information & scheduling,CalDAV + AppDaemon ICS sync,CalDAV; AppDaemon script,Hybrid,Read/Write,Bin collection calendar,Live
+Information & scheduling,UK Bin Collection Data,Council site scrape,Cloud,Read,Bin days,Live
+Information & scheduling,Workday / UK bank holidays,HA core / public API,Hybrid,Read,Working-day logic,Live (bank-holiday source to confirm)
+Information & scheduling,Rail departures,Public API,Cloud,Read,Local departures board,Live
+Information & scheduling,Flight-tracking service,Cloud API,Cloud,Read,Flights overhead,Live
+Information & scheduling,Feedreader (2 feeds),RSS,Cloud,Read,News headlines,Live
+Information & scheduling,Sports scores,Public API,Cloud,Read,Match tracking,Live
+Information & scheduling,Currency rates,Public API,Cloud,Read,Exchange rates,Confirm (not in config entries; may be YAML/REST or removed)
+Information & scheduling,Shopping List,HA core,Local,Read/Write,Lists,Live
+Information & scheduling,Selenium (container),Headless browser automation,Local,Read,Scrapes the council bin-collection site for the bin-collection integration,Live
+People & presence,Person / Mobile App,HA companion app,Hybrid,Read/Write,"Presence, phone sensors, notifications",Live
+People & presence,Personal integrations (not itemised),Various,Cloud,Read,"Health, fitness, family location, family finance and personal-device services (about 12 entries)",Live
+Vehicles,Electric vehicle (vendor API),Vendor API,Cloud,Read/Write,Vehicle status,Partial (pairing incomplete)
