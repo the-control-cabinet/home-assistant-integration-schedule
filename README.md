@@ -386,7 +386,6 @@ Source: [data/backlog.csv](data/backlog.csv)
 | Platform | OpenWebRX SDR receiver via Portainer | Planned |
 | Platform | InfluxDB + Grafana long-term trending | Planned |
 | Platform | Node-RED supervisory flows (project #3) | WIP |
-| Platform | Credential rotation (MQTT, cloud accounts, ESP32 fallback, API keys) | WIP |
 | Presence | Bermuda 3D spatial mapping | Planned |
 | Cameras | Local RTSP cameras and NVR (Frigate) | Planned |
 | Voice | Local voice assistant (INMP441 mic, AI agent, smart-speaker playback) | Planned |
@@ -422,10 +421,9 @@ More detail: [docs/lessons-learned.md](docs/lessons-learned.md)
 
 - All credentials are in `secrets.yaml` (HA) and `/config/esphome/secrets.yaml` (ESP32 fleet). None appear in configs or repos.
 - ESPHome API encryption on every board; fallback hotspot passwords 8+ characters.
-- **Rotation list** (an active maintenance item): MQTT broker, cloud account passwords, ESP32 fallback passwords, weather-station API keys.
 - Remote access only through the Home Assistant Cloud encrypted relay. **No port-forwards**, and HA isn't directly exposed to the internet.
 - Security-system logic, device locations, network specifics and **vendor names of personal cloud accounts** are deliberately kept out of this repo.
-- 2FA on the HA account and on all linked cloud accounts.
+- Account and credential hardening is reviewed periodically; open items are tracked privately, not published.
 
 ## 12. Keeping the schedule current
 
@@ -451,7 +449,6 @@ The same commands, plus counts by domain, are in [`scripts/list-integrations.sh`
 - [ ] **Health monitoring of the integrations themselves:** Uptime Kuma or HA watchdogs on gateways, brokers and cloud APIs.
 - [ ] **Points schedule per system:** extend this integration schedule down to point level for the plant systems (heating, water, fire).
 - [ ] Reduce cloud dependency where local alternatives exist (e.g. Tuya → LocalTuya).
-- [ ] Credential rotation (section 10).
 
 ## 14. Skills demonstrated (BMS / building automation)
 
@@ -464,7 +461,7 @@ The same commands, plus counts by domain, are in [`scripts/list-integrations.sh`
 | Command vs monitor separation | Write-access risk tiers with controls |
 | Head-end administration | Hardware sizing, migration, recorder/trend-log strategy, backups, remote access |
 | RF planning | Zigbee vs Wi-Fi channel separation |
-| Credential management | Secrets separation, encryption, rotation |
+| Credential management | Secrets separation, encryption |
 | Operations documentation | Add-on roles, automation and dashboard inventories, a maintained backlog with WIP/planned status |
 
 📺 [The Control Cabinet on YouTube](https://www.youtube.com/channel/UC5Cupmz7vlfcodpCX7k8iuQ)

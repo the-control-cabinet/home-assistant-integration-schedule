@@ -17,7 +17,6 @@ Platform,Uptime Kuma (integration/gateway health),Planned
 Platform,OpenWebRX SDR receiver via Portainer,Planned
 Platform,InfluxDB + Grafana long-term trending,Planned
 Platform,Node-RED supervisory flows (project #3),WIP
-Platform,"Credential rotation (MQTT, cloud accounts, ESP32 fallback, API keys)",WIP
 Presence,Bermuda 3D spatial mapping,Planned
 Cameras,Local RTSP cameras and NVR (Frigate),Planned
 Voice,"Local voice assistant (INMP441 mic, AI agent, smart-speaker playback)",Planned

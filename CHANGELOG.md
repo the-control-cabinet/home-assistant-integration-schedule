@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.4.1] - 2026-10-27
+- Security hygiene: open security/credential items removed from the public backlog and roadmap (tracked privately).
+
 ## [1.4.0] - 2026-10-27
 - Cloud services tied to personal accounts are named by function, not vendor (energy, smart meter, EV charger, appliances, voice, consoles, backup, AI, travel, flight tracking…). Local and technical integrations keep their names.
 - Added the Selenium container (council bin-collection scraping) and an ADS-B receiver (planned); removed personal health and fitness items from the backlog.
@@ -7,7 +10,7 @@
 ## [1.3.0] - 2026-10-27: security hardening of the documentation
 - Security devices and logic genericised (no brands or automation details for alarm, locks, cameras or entrances); resilience table no longer itemises security dependencies.
 - Router brand and Tuya protocol/port details removed; EV integration genericised.
-- Security section states: no port-forwards, encrypted relay only, 2FA, and security specifics withheld by design.
+- Security section states: no port-forwards, encrypted relay only, and security specifics withheld by design.
 
 ## [1.2.0] - 2026-10-27
 ### Changed
