@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.4.2] - 2026-12-01 (batch 22)
+- Integration count made consistent: about 110 integrations (342 config entries) in the README and lessons learned; portfolio numbering removed.
+
 ## [1.4.1] - 2026-10-27
 - Security hygiene: open security/credential items removed from the public backlog and roadmap (tracked privately).
 

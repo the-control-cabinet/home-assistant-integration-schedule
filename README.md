@@ -1,6 +1,6 @@
 # Home Assistant Integration Schedule: a Smart Home Documented Like a BMS Head-End
 
-**The integration estate of a working Home Assistant installation, about 110 integrations across heating, energy, water, life safety, security, lighting, media and environment, documented the way a BMS integrator documents a head-end. Each entry records the system it serves, its protocol and transport, whether it's local or cloud, whether it reads or writes, and its status. It's the baseline for portfolio project #3: a Home Assistant + Node-RED supervisory layer.**
+**The integration estate of a working Home Assistant installation, about 110 integrations across heating, energy, water, life safety, security, lighting, media and environment, documented the way a BMS integrator documents a head-end. Each entry records the system it serves, its protocol and transport, whether it's local or cloud, whether it reads or writes, and its status. It's the baseline for the Home Assistant + Node-RED supervisory layery layer.**
 
 [![YouTube](https://img.shields.io/badge/YouTube-The%20Control%20Cabinet-red?logo=youtube)](https://www.youtube.com/channel/UC5Cupmz7vlfcodpCX7k8iuQ)
 [![Portfolio](https://img.shields.io/badge/Portfolio-the--control--cabinet-24292f?logo=github)](https://github.com/the-control-cabinet)
@@ -16,7 +16,7 @@
 >
 > Every entry is classified **local / cloud / hybrid** and **read / read-write**, which drives resilience (what still works with the internet down) and risk (what HA can actually change).
 
-**Portfolio position:** Stage 2 · Management level. The baseline for **#3, HA + Node-RED supervisory controller**. Related: [Evohome heating & RAMSES-II](https://github.com/the-control-cabinet/evohome-heating-controls-ramses-integration) · [Mains water metering (Modbus RTU)](https://github.com/the-control-cabinet/mains-water-metering-modbus-rtu) · [Aico fire/CO interface](https://github.com/the-control-cabinet/aico-ei413-shelly-ha) · [VPin cabinet](https://github.com/the-control-cabinet/tukkari-vpin-real-mech-cabinet)
+**Portfolio position:** Management level. The baseline for the **HA + Node-RED supervisory layer**. Related: [Evohome heating & RAMSES-II](https://github.com/the-control-cabinet/evohome-heating-controls-ramses-integration) · [Mains water metering (Modbus RTU)](https://github.com/the-control-cabinet/mains-water-metering-modbus-rtu) · [Aico fire/CO interface](https://github.com/the-control-cabinet/aico-ei413-shelly-ha) · [VPin cabinet](https://github.com/the-control-cabinet/tukkari-vpin-real-mech-cabinet)
 
 ---
 
@@ -33,7 +33,7 @@
 10. [Issues dealt with](#10-issues-dealt-with)
 11. [Security and credentials](#11-security-and-credentials)
 12. [Keeping the schedule current](#12-keeping-the-schedule-current)
-13. [Roadmap: towards the supervisory layer (#3)](#13-roadmap-towards-the-supervisory-layer-3)
+13. [Roadmap: towards the supervisory layer](#13-roadmap-towards-the-supervisory-layer-3)
 14. [Skills demonstrated](#14-skills-demonstrated-bms--building-automation)
 
 ---
@@ -42,7 +42,7 @@
 
 On a commercial site the BMS integration schedule is the contract between systems. It lists every third-party system (chillers, meters, fire panel, lighting, access control), its protocol (BACnet, Modbus, M-Bus, KNX, LON, API), the points exchanged, and whether the BMS only monitors or also commands. Without it nobody can answer "what breaks if this goes down?" or "who can change that setpoint?".
 
-A home with about 100 integrations has the same problem at a smaller scale. This schedule answers:
+A home with about 110 integrations has the same problem at a smaller scale. This schedule answers:
 - **What is connected, and how?** (protocol and transport)
 - **Where does the data go?** (local, cloud or hybrid)
 - **Can the head-end command it?** (read vs read/write)
@@ -360,7 +360,7 @@ Source: [data/dashboards.csv](data/dashboards.csv)
 | Heating | Evohome zones (cloud + RAMSES-II rf_* entities), heat demand | Live |
 | VPin | Rail-current card per PSU (60 s history, fast/smoothed/peak, zero/reset buttons) | Live |
 | Life safety | Aico fire/CO/fault status | Planned |
-| Energy (#5) | Whole-home energy dashboard: energy supplier, smart meter, EV charger, EV, sub-metering | Planned |
+| Energy | Whole-home energy dashboard: energy supplier, smart meter, EV charger, EV, sub-metering | Planned |
 
 ### Still to implement (WIP and planned)
 
@@ -389,7 +389,7 @@ Source: [data/backlog.csv](data/backlog.csv)
 | Presence | Bermuda 3D spatial mapping | Planned |
 | Cameras | Local RTSP cameras and NVR (Frigate) | Planned |
 | Voice | Local voice assistant (INMP441 mic, AI agent, smart-speaker playback) | Planned |
-| Dashboard | Whole-home energy dashboard (#5) | Planned |
+| Dashboard | Whole-home energy dashboard | Planned |
 | Dashboard | Aico fire/CO status card | Planned |
 | Clean-up | Energy supplier integration: review 161 config entries (duplicate cost trackers / target rates) and the numbering | WIP |
 | Clean-up | Remove the leftover ZHA integration (Zigbee now on Zigbee2MQTT) | Planned |
@@ -441,10 +441,10 @@ grep -o '"domain": *"[^"]*"\|"title": *"[^"]*"' /config/.storage/core.config_ent
 
 The same commands, plus counts by domain, are in [`scripts/list-integrations.sh`](scripts/list-integrations.sh). Reconcile the output with the schedule after any change, and update the automations, dashboards and backlog CSVs as items go live.
 
-## 13. Roadmap: towards the supervisory layer (#3)
+## 13. Roadmap: towards the supervisory layer
 
-- [ ] **Node-RED supervisory flows** above the integration layer: cross-system logic such as optimum start (#4), energy (#5) and alarm handling (#6).
-- [ ] **Alarm and trend strategy (#6):** classify integration and device alarms by priority, de-duplicate, and route to phone, dashboard and log.
+- [ ] **Node-RED supervisory flows** above the integration layer: cross-system logic such as optimum start, energy and alarm handling.
+- [ ] **Alarm and trend strategy:** classify integration and device alarms by priority, de-duplicate, and route to phone, dashboard and log.
 - [ ] **Long-term trending:** InfluxDB + Grafana for the points worth keeping beyond the 10-day recorder.
 - [ ] **Health monitoring of the integrations themselves:** Uptime Kuma or HA watchdogs on gateways, brokers and cloud APIs.
 - [ ] **Points schedule per system:** extend this integration schedule down to point level for the plant systems (heating, water, fire).
