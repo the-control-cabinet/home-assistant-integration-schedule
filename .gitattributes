@@ -1,0 +1,2 @@
+# Language bar: the schedule is CSV data and documentation; count the CSV so one helper script doesn't label the repo "Shell"
+*.csv linguist-detectable=true
