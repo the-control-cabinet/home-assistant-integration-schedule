@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.4.3] - 2026-12-03 (batch 24)
+- Tuya row: window camera on the cloud integration (HA 2026.12). Currency rates confirmed live (YAML custom component). Backlog: Ramses Extras debugger, evohome_1 rebuild, Optoma re-setup, Alexa Media set-up, window camera motion via Xtend Tuya.
+
 ## [1.4.2] - 2026-12-01 (batch 22)
 - Integration count made consistent: about 110 integrations (342 config entries) in the README and lessons learned; portfolio numbering removed.
 

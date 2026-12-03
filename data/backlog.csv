@@ -27,3 +27,8 @@ Clean-up,Remove the leftover ZHA integration (Zigbee now on Zigbee2MQTT),Planned
 Clean-up,"Confirm currency rates, AuroraWatch UK and bank-holiday sources (not in config entries)",Planned
 Documentation,Document the 2 custom dashboards and the default Overview views,Planned
 Platform,"ADS-B receiver (local aircraft tracking, dump1090) to complement the cloud flight-tracking service",Planned
+Integration,Ramses Extras: enable the RF debugger only (traffic analyser and packet-log explorer),Planned
+Integration,Rebuild the evohome_1 copy from the 2026.12 core files (pin raised to 3.4.0 as a stop-gap),Planned
+Integration,Optoma projector: re-set up (config entry lost),Planned
+Integration,Alexa Media Player: set up (Echo announcements),Planned
+Cameras,Window camera motion events via Xtend Tuya (trial),Planned

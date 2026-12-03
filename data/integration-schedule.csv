@@ -26,7 +26,7 @@ Field networks & platform,iBeacon,BLE,Local,Read,Beacon tracking,Live
 Field networks & platform,rtl_433 (RTL-SDR),433/868 MHz receive → MQTT,Local,Read,Third-party RF sensors (e.g. weather sensor),Live
 Field networks & platform,Matter / Thread,Matter over Thread/Wi-Fi,Local,Read/Write,Matter devices; Thread network,Live
 Field networks & platform,Shelly (2),Local API,Local,Read/Write,Relays and inputs,Live
-Field networks & platform,Tuya-platform devices (vendor cloud),Vendor cloud,Cloud,Read/Write,Tuya devices not on LocalTuya,Live
+Field networks & platform,Tuya-platform devices (vendor cloud),Vendor cloud,Cloud,Read/Write,"Tuya devices not on LocalTuya, incl. a window camera (cloud stream from HA 2026.12; no local control)",Live
 Field networks & platform,Sonoff Wi-Fi devices (vendor cloud / LAN),Vendor cloud / LAN,Hybrid,Read/Write,Sonoff Wi-Fi devices,Live
 Field networks & platform,Appliance hub (vendor cloud),Vendor cloud,Cloud,Read/Write,Appliance-hub devices,Live
 Field networks & platform,Router integration,Router API (LAN),Local,Read,"Device presence, router stats",Live
@@ -82,7 +82,7 @@ Information & scheduling,Rail departures,Public API,Cloud,Read,Local departures 
 Information & scheduling,Flight-tracking service,Cloud API,Cloud,Read,Flights overhead,Live
 Information & scheduling,Feedreader (2 feeds),RSS,Cloud,Read,News headlines,Live
 Information & scheduling,Sports scores,Public API,Cloud,Read,Match tracking,Live
-Information & scheduling,Currency rates,Public API,Cloud,Read,Exchange rates,Confirm (not in config entries; may be YAML/REST or removed)
+Information & scheduling,Currency rates,Public API (YAML-configured custom component),Cloud,Read,Exchange rates,Live (confirmed 3 Dec; an unused second currency component removed)
 Information & scheduling,Shopping List,HA core,Local,Read/Write,Lists,Live
 Information & scheduling,Selenium (container),Headless browser automation,Local,Read,Scrapes the council bin-collection site for the bin-collection integration,Live
 People & presence,Person / Mobile App,HA companion app,Hybrid,Read/Write,"Presence, phone sensors, notifications",Live
